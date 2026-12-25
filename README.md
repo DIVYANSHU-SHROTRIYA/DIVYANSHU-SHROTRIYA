@@ -1,61 +1,169 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=200&section=header&text=DIVYANSHU%20SHROTRIYA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Reality&descAlignY=58&animation=fadeIn" width="100%"/>
-
-<h2>⚡ Full Stack Developer | CSE Student</h2>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Passionate+about+Technology;Problem+Solver+%7C+DSA+Enthusiast;MERN+Stack+Developer;Always+Learning+Something+New" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&text=DIVYANSHU%20SHROTRIYA&fontSize=45&color=0:00DBDE,50:7B2FF7,100:090979&stroke=00DBDE&strokeWidth=2&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=16&descAlignY=65"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/DIVYANSHU-SHROTRIYA)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00DBDE&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;B.Tech+Computer+Science+Student;DSA+%7C+MERN+Stack+%7C+Problem+Solving;Building+Projects+That+Matter;Turning+Ideas+Into+Reality"/>
+
+<br/><br/>
+
+<a href="https://github.com/DIVYANSHU-SHROTRIYA">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/divyanshu-shrotriya-1156a2330/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://leetcode.com/u/Divyanshu_Shrotriya/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 ABOUT ME
 
-```yaml
-Name: Divyanshu Shrotriya
-Education: B.Tech in Computer Science & Engineering
-College: Poornima Institute of Engineering & Technology
-Location: India
+<img align="right" width="130" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Interests:
-  - Full Stack Development
-  - Data Structures & Algorithms
-  - Artificial Intelligence
-  - Software Development
+- 🎓 B.Tech Computer Science & Engineering
+- 🏫 Poornima Institute of Engineering & Technology
+- 📍 India
+- 💻 Interested in Full Stack Development
+- 🧠 DSA and Problem Solving Enthusiast
+- 🤖 Exploring Artificial Intelligence
+- 🚀 Building real-world projects
 
-Currently_Focusing:
-  - Problem Solving
-  - MERN Stack
-  - Building Real World Projects
+<br clear="right"/>
 
+---
 
-  ⚙️ Tech Stack
-<div align="center">Programming Languages
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,javascript" />Frontend Development
-<img src="https://skillicons.dev/icons?i=html,css,react,redux,vite" />Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />Tools & Technologies
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,streamlit" /></div>
-| Project | Description | Technology |
-|:---|:---|:---|
-| 🌫️ AQI Prediction System | Air quality prediction and visualization | Python, ML, Streamlit |
-| 📚 LearnFlow | AI-powered Learning Management System | MERN, Groq AI |
-| 🥜 NutriNest | Modern Dry Fruits E-commerce Website | React, Redux |
-| 🌍 Pollution Monitoring | IoT-based environmental monitoring | ESP8266, MQ135 |
-📊 GitHub Analytics
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=DIVYANSHU-SHROTRIYA&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DIVYANSHU-SHROTRIYA&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" />
-<img src="https://streak-stats.demolab.com?user=DIVYANSHU-SHROTRIYA&theme=tokyonight&hide_border=true&border_radius=15" /></div>
+## ⚡ TECH STACK
 
-🌐 Connect With Me
-<div align="center"><a href="https://github.com/DIVYANSHU-SHROTRIYA">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="https://www.linkedin.com/in/divyanshu-shrotriya-1156a2330/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a><a href="https://leetcode.com/u/Divyanshu_Shrotriya/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a></div><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D4FF,100:090979&height=100&section=footer" width="100%"/></div>
-```
+### Programming Languages
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=cpp,c,java,python,javascript"/>
+
+</div>
+
+### Frontend Development
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,redux,vite"/>
+
+</div>
+
+### Backend & Database
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql"/>
+
+</div>
+
+### Tools & Technologies
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,streamlit"/>
+
+</div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌫️ AQI Prediction System
+
+Air Quality Index prediction and visualization system.
+
+**Tech Stack:** Python, Pandas, Scikit-learn, Streamlit
+
+</td>
+<td width="50%">
+
+### 📚 LearnFlow
+
+AI-powered Learning Management System with chatbot functionality.
+
+**Tech Stack:** MERN Stack, Groq AI
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🥜 NutriNest
+
+Modern dry-fruit e-commerce website with shopping cart functionality.
+
+**Tech Stack:** React, Redux, JavaScript
+
+</td>
+<td width="50%">
+
+### 🌍 Pollution Monitoring System
+
+IoT-based environmental monitoring system.
+
+**Tech Stack:** ESP8266, MQ135, DHT11, Arduino IoT Cloud
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DIVYANSHU-SHROTRIYA&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DIVYANSHU-SHROTRIYA&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=DIVYANSHU-SHROTRIYA&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/DIVYANSHU-SHROTRIYA">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Code-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/divyanshu-shrotriya-1156a2330/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://leetcode.com/u/Divyanshu_Shrotriya/">
+<img src="https://img.shields.io/badge/LeetCode-Solve_Together-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ KEEP BUILDING. KEEP LEARNING. KEEP GROWING.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7B2FF7,100:00DBDE&height=120&section=footer"/>
+
+</div>
