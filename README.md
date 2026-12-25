@@ -78,59 +78,57 @@
 
 ## 🚀 FEATURED PROJECTS
 
-\<div align="center">
-
-\<table> \<tr> \<td width="50%" align="center">
+<table>
+<tr>
+<td width="50%" align="center">
 
 ### 📚 LearnFlow
 
-\<img src="assets/learnflow\.png" width="100%" alt="LearnFlow Screenshot"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/learnflow.png" width="100%" alt="LearnFlow"/>
 
 **AI-Powered Learning Management System**
 
 `React` `Node.js` `Express` `MongoDB` `Groq AI`
 
-\</td>
-
-\<td width="50%" align="center">
+</td>
+<td width="50%" align="center">
 
 ### 🌫️ AQI Prediction System
 
-\<img src="assets/aqi-prediction.png" width="100%" alt="AQI Prediction Screenshot"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/aqi-prediction.png" width="100%" alt="AQI Prediction"/>
 
 **Air Quality Prediction & Visualization**
 
 `Python` `Pandas` `Scikit-learn` `Streamlit`
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" align="center">
+<tr>
+<td width="50%" align="center">
 
 ### 🎓 Student Marks Manager
 
-\<img src="assets/student-marks.png" width="100%" alt="Student Marks Screenshot"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/student-marks.png" width="100%" alt="Student Marks"/>
 
 **Student Management System**
 
 `React` `Node.js` `Express` `MongoDB` `JWT`
 
-\</td>
-
-\<td width="50%" align="center">
+</td>
+<td width="50%" align="center">
 
 ### 🥜 NutriNest
 
-\<img src="assets/nutrinest.png" width="100%" alt="NutriNest Screenshot"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/nutrinest.png" width="100%" alt="NutriNest"/>
 
 **Dry Fruit E-Commerce Website**
 
 `React` `Redux` `JavaScript` `CSS`
 
-\</td>
-\</tr>
-\</table>
-
-\</div>
+</td>
+</tr>
+</table>
 
 
 ## 📊 GITHUB ANALYTICS
