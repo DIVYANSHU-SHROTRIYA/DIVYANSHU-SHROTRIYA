@@ -78,51 +78,60 @@
 
 ## 🚀 FEATURED PROJECTS
 
-<table>
-<tr>
-<td width="50%">
+\<div align="center">
 
-### 🌫️ AQI Prediction System
-
-Air Quality Index prediction and visualization system.
-
-**Tech Stack:** Python, Pandas, Scikit-learn, Streamlit
-
-</td>
-<td width="50%">
+\<table> \<tr> \<td width="50%" align="center">
 
 ### 📚 LearnFlow
 
-AI-powered Learning Management System with chatbot functionality.
+\<img src="assets/learnflow\.png" width="100%" alt="LearnFlow Screenshot"/>
 
-**Tech Stack:** MERN Stack, Groq AI
+**AI-Powered Learning Management System**
 
-</td>
-</tr>
+`React` `Node.js` `Express` `MongoDB` `Groq AI`
 
-<tr>
-<td width="50%">
+\</td>
+
+\<td width="50%" align="center">
+
+### 🌫️ AQI Prediction System
+
+\<img src="assets/aqi-prediction.png" width="100%" alt="AQI Prediction Screenshot"/>
+
+**Air Quality Prediction & Visualization**
+
+`Python` `Pandas` `Scikit-learn` `Streamlit`
+
+\</td> \</tr>
+
+\<tr> \<td width="50%" align="center">
+
+### 🎓 Student Marks Manager
+
+\<img src="assets/student-marks.png" width="100%" alt="Student Marks Screenshot"/>
+
+**Student Management System**
+
+`React` `Node.js` `Express` `MongoDB` `JWT`
+
+\</td>
+
+\<td width="50%" align="center">
 
 ### 🥜 NutriNest
 
-Modern dry-fruit e-commerce website with shopping cart functionality.
+\<img src="assets/nutrinest.png" width="100%" alt="NutriNest Screenshot"/>
 
-**Tech Stack:** React, Redux, JavaScript
+**Dry Fruit E-Commerce Website**
 
-</td>
-<td width="50%">
+`React` `Redux` `JavaScript` `CSS`
 
-### 🌍 Pollution Monitoring System
+\</td>
+\</tr>
+\</table>
 
-IoT-based environmental monitoring system.
+\</div>
 
-**Tech Stack:** ESP8266, MQ135, DHT11, Arduino IoT Cloud
-
-</td>
-</tr>
-</table>
-
----
 
 ## 📊 GITHUB ANALYTICS
 
