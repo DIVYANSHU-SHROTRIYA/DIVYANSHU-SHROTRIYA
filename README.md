@@ -84,7 +84,7 @@
 
 ### 📚 LearnFlow
 
-<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/learnflow.png" width="100%" alt="LearnFlow"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/learnflow.png.png" width="100%" alt="LearnFlow"/>
 
 **AI-Powered Learning Management System**
 
@@ -95,7 +95,7 @@
 
 ### 🌫️ AQI Prediction System
 
-<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/aqi-prediction.png" width="100%" alt="AQI Prediction"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/aqi-prediction.png.png" width="100%" alt="AQI Prediction"/>
 
 **Air Quality Prediction & Visualization**
 
@@ -109,7 +109,7 @@
 
 ### 🎓 Student Marks Manager
 
-<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/student-marks.png" width="100%" alt="Student Marks"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/student-marks.png.png" width="100%" alt="Student Marks"/>
 
 **Student Management System**
 
@@ -120,7 +120,7 @@
 
 ### 🥜 NutriNest
 
-<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/nutrinest.png" width="100%" alt="NutriNest"/>
+<img src="https://raw.githubusercontent.com/DIVYANSHU-SHROTRIYA/DIVYANSHU-SHROTRIYA/main/assets/nutrinest.png.png" width="100%" alt="NutriNest"/>
 
 **Dry Fruit E-Commerce Website**
 
